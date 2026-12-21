@@ -11,4 +11,4 @@ resources:
 images:
   - name: churn-api
     newName: ghcr.io/lujain06t/lab5
-    newTag: broken-tag # latest
+    newTag: latest
