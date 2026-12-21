@@ -12,6 +12,8 @@ VM type, disk size, traffic, and Azure agreement.
 - 730 hours per month.
 - Managed disks and a modest amount of outbound traffic.
 - Basic monitoring and container registry usage.
+- Current lab environment runs locally on minikube ($0 cloud spend); the table above models a production-like AKS baseline.
+
 
 ## Estimated monthly costs (USD)
 
